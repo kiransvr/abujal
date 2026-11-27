@@ -169,7 +169,7 @@ body {
 
 /* Impact section photo strip */
 .impact-photo-strip img {
-  height: 330px;
+  height: 275px;
   width: 40%;
   object-fit: cover;
   border-radius: 8px;
